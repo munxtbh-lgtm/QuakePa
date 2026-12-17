@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="QuakePA">
+  <rect x="4" y="4" width="248" height="248" rx="44" fill="#0000b8"/>
+  <text
+    x="128"
+    y="118"
+    text-anchor="middle"
+    fill="#f1f5f9"
+    font-family="'Impact', 'Arial Black', 'Plus Jakarta Sans', sans-serif"
+    font-size="60"
+    font-weight="900"
+    letter-spacing="1.5"
+  >QuakePA</text>
+  <path
+    d="M16 184 L36 184 L41 174 L46 196 L51 168 L56 202 L61 176 L67 192 L73 160 L79 210 L85 154 L91 214 L97 166 L103 206 L109 144 L115 224 L121 136 L127 232 L133 142 L139 224 L145 152 L151 212 L157 164 L163 202 L169 170 L175 196 L181 178 L187 190 L193 166 L199 204 L205 162 L211 206 L217 172 L223 196 L229 178 L235 188 L240 184"
+    fill="none"
+    stroke="#f8fafc"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

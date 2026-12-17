@@ -1,0 +1,186 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  color-scheme: dark;
+  --qp-bg: #060d18;
+  --qp-panel: #0c1728;
+  --qp-panel-alt: #101e33;
+  --qp-border: #1e324e;
+  --qp-text: #e2e8f0;
+  --qp-muted: #94a3b8;
+  --qp-accent: #38bdf8;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--qp-bg);
+  color: var(--qp-text);
+}
+
+[data-theme='high_contrast'] {
+  --qp-bg: #020408;
+  --qp-panel: #050a14;
+  --qp-panel-alt: #091324;
+  --qp-border: #3b5e8c;
+  --qp-text: #ffffff;
+  --qp-muted: #cbd5e1;
+}
+
+[data-theme='high_contrast'] .border-\[\#1e324e\] {
+  border-color: #3b5e8c !important;
+}
+
+[data-theme='high_contrast'] .bg-\[\#0c1728\] {
+  background-color: #050a14 !important;
+}
+
+.font-mono,
+.tabular-nums {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Leaflet operational integration with customizable map style */
+.leaflet-container {
+  background: radial-gradient(circle at 50% 48%, #0a2342 0%, #071930 62%, #051122 100%) !important;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+}
+
+[data-map-style='negro'].leaflet-container {
+  background: #05070c !important;
+}
+
+[data-map-style='gris'].leaflet-container {
+  background: #1f2630 !important;
+}
+
+[data-map-style='blanco'].leaflet-container {
+  background: #dbe6f2 !important;
+}
+
+[data-map-style='satelite'].leaflet-container {
+  background: #061322 !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0d1a2d !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #263f61 !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55) !important;
+}
+
+.leaflet-popup-close-button {
+  color: #94a3b8 !important;
+}
+
+.leaflet-control-scale-line {
+  background: rgba(9, 19, 34, 0.88) !important;
+  border: 1px solid #2b4568 !important;
+  border-top: none !important;
+  color: #cbd5e1 !important;
+  font-family: 'IBM Plex Mono', monospace !important;
+  font-size: 11px !important;
+}
+
+.qp-geo-label {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: rgba(148, 179, 212, 0.72);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+[data-map-style='blanco'] .qp-geo-label {
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+.qp-province-tooltip {
+  background: rgba(10, 20, 36, 0.92) !important;
+  border: 1px solid #2b476b !important;
+  color: #e2e8f0 !important;
+  font-size: 11px !important;
+  padding: 4px 8px !important;
+}
+
+/* Custom thin dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #081220;
+}
+::-webkit-scrollbar-thumb {
+  background: #223856;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33537d;
+}
+
+.leaflet-pane > div {
+  will-change: transform;
+}
+
+.qp-station-detecting {
+  will-change: opacity;
+  transition: opacity 0.12s ease-in-out;
+}
+
+.qp-wave-edge-badge {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+.qp-city-target-pin {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+.qp-blink-phase-off .qp-station-detecting {
+  opacity: 0 !important;
+}
+
+@keyframes qpLegendBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0.15;
+  }
+}
+
+.qp-legend-blink {
+  animation: qpLegendBlink 0.72s steps(2, end) infinite;
+}
+
+.qp-mmi-badge {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+/* Landscape mobile & short-screen laptop adjustments */
+@media (orientation: landscape) and (max-height: 520px) {
+  .qp-hide-short-landscape {
+    display: none !important;
+  }
+  .qp-compact-header {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.25rem !important;
+  }
+}
+

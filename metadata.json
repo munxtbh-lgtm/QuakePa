@@ -1,0 +1,6 @@
+{
+  "name": "QuakePa",
+  "description": "Sistema independiente de monitoreo, detección, análisis y visualización sísmica dedicado exclusivamente a la República de Panamá.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
